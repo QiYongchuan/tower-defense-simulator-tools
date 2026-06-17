@@ -1,0 +1,39 @@
+{
+  "game": {
+    "name": "Tower Defense Simulator",
+    "robloxId": "3260590327",
+    "developer": "Paradoxum Games",
+    "genre": "Tower Defense",
+    "currentVersion": "v1.84.0",
+    "lastUpdated": "2026-06-17",
+    "platforms": ["Roblox"]
+  },
+  "stats": {
+    "visits": "4.75 billion",
+    "favorites": "2 million+",
+    "likes": "2 million+",
+    "onlineNow": "8,000 - 18,000",
+    "serverSize": 4,
+    "active": true
+  },
+  "seo": {
+    "siteTitle": "Tower Defense Simulator Guide & Tools 2026",
+    "siteDescription": "The ultimate Tower Defense Simulator companion — DPS calculator, codes, tier list, and guides. Updated daily.",
+    "baseUrl": "https://tower-defense-simulator-tools.pages.dev",
+    "primaryKeywords": ["tower defense simulator", "tds calculator", "tower defense simulator codes"],
+    "secondaryKeywords": ["tower defense simulator tier list", "tds dps calculator", "tower defense simulator guide", "tds best towers"],
+    "defaultOgImage": "/og-default.png"
+  },
+  "routes": [
+    { "path": "/", "title": "Tower Defense Simulator Guide", "priority": "1.0" },
+    { "path": "/calculator", "title": "Tower Defense Simulator DPS Calculator", "priority": "0.9" },
+    { "path": "/codes", "title": "Tower Defense Simulator Codes", "priority": "0.9" },
+    { "path": "/tier-list", "title": "Tower Defense Simulator Tier List", "priority": "0.9" },
+    { "path": "/beginner-guide", "title": "Tower Defense Simulator Beginner Guide", "priority": "0.8" },
+    { "path": "/updates", "title": "Tower Defense Simulator Updates", "priority": "0.8" },
+    { "path": "/wiki", "title": "Tower Defense Simulator Wiki", "priority": "0.8" },
+    { "path": "/about", "title": "About", "priority": "0.5" },
+    { "path": "/terms", "title": "Terms of Service", "priority": "0.5" },
+    { "path": "/privacy-policy", "title": "Privacy Policy", "priority": "0.5" }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "code": "ICYFREEZE",
+    "reward": "IcyTea Skin (Freezer)",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2025-04-01",
+    "status": "active",
+    "isNew": false
+  },
+  {
+    "code": "DOUBLEBLOXIES",
+    "reward": "Kasodus Skin (Cowboy)",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2025-04-01",
+    "status": "active",
+    "isNew": false
+  },
+  {
+    "code": "BIGGERISSMALLER",
+    "reward": "1500 Coins",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2025-04-01",
+    "status": "active",
+    "isNew": false
+  },
+  {
+    "code": "5KMILESTONE",
+    "reward": "Twitter Skin (Minigunner)",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2025-04-01",
+    "status": "active",
+    "isNew": false
+  },
+  {
+    "code": "B1RDHUNT3R",
+    "reward": "Hunter Tower",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2025-04-01",
+    "status": "active",
+    "isNew": false
+  },
+  {
+    "code": "OOFB1RTHD4Y!",
+    "reward": "Springtime Commander Skin",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2025-04-01",
+    "status": "active",
+    "isNew": false
+  },
+  {
+    "code": "XMASDELAY",
+    "reward": "Platinum Crate",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2024-12-01",
+    "status": "expired",
+    "isNew": false
+  },
+  {
+    "code": "COMMUNITYWASHERE",
+    "reward": "1000 Coins",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2024-12-01",
+    "status": "expired",
+    "isNew": false
+  },
+  {
+    "code": "WHATAPATCH",
+    "reward": "2500 Coins",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2024-12-01",
+    "status": "expired",
+    "isNew": false
+  },
+  {
+    "code": "TDS5YEARS!",
+    "reward": "1 Party Skincrate",
+    "source": "TDS Legacy Wiki",
+    "addedDate": "2024-12-01",
+    "status": "expired",
+    "isNew": false
+  }
+]

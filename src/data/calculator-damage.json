@@ -1,0 +1,41 @@
+{
+  "gameName": "Tower Defense Simulator",
+  "lastUpdated": "2026-06-17",
+  "buffs": [
+    {
+      "id": "none",
+      "name": "No Buffs",
+      "damageMultiplier": 1.0,
+      "fireRateMultiplier": 1.0,
+      "rangeMultiplier": 1.0
+    },
+    {
+      "id": "commander",
+      "name": "Commander (Call to Arms)",
+      "damageMultiplier": 1.0,
+      "fireRateMultiplier": 0.45,
+      "rangeMultiplier": 1.0
+    },
+    {
+      "id": "dj-booth",
+      "name": "DJ Booth (Max Level)",
+      "damageMultiplier": 1.0,
+      "fireRateMultiplier": 1.0,
+      "rangeMultiplier": 1.35
+    },
+    {
+      "id": "commander-dj",
+      "name": "Commander + DJ Booth",
+      "damageMultiplier": 1.0,
+      "fireRateMultiplier": 0.45,
+      "rangeMultiplier": 1.35
+    }
+  ],
+  "enemyDefenseOptions": [0, 10, 20, 30, 50, 100],
+  "defaultValues": {
+    "damage": 100,
+    "fireRate": 1.0,
+    "range": 15,
+    "cost": 5000
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "id": "commander",
+      "name": "Commander",
+      "slug": "commander",
+      "category": "Support",
+      "rarity": "Common",
+      "description": "Provides a global firerate buff with Call to Arms ability. Essential support tower that can be chained with multiple Commanders.",
+      "tags": ["support", "firerate-buff", "essential", "chainable"]
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "slug": "farm",
+      "category": "Economy",
+      "rarity": "Common",
+      "description": "Generates bonus cash every wave. Vital for economy in longer matches.",
+      "tags": ["economy", "cash", "essential"]
+    },
+    {
+      "id": "accelerator",
+      "name": "Accelerator",
+      "slug": "accelerator",
+      "category": "Offense",
+      "rarity": "Rare",
+      "description": "One of the highest raw DPS towers in the game. Melts enemies when supported by Commander and DJ Booth.",
+      "tags": ["dps", "late-game", "stun-immune"]
+    },
+    {
+      "id": "ranger",
+      "name": "Ranger",
+      "slug": "ranger",
+      "category": "Offense",
+      "rarity": "Rare",
+      "description": "Longest range in the game, full stun immunity, flying detection. Practical Hardcore DPS tower.",
+      "tags": ["range", "flying-detection", "hardcore", "stun-immune"]
+    },
+    {
+      "id": "dj-booth",
+      "name": "DJ Booth",
+      "slug": "dj-booth",
+      "category": "Support",
+      "rarity": "Rare",
+      "description": "Provides range and discount buffs to nearby towers at max level.",
+      "tags": ["support", "range-buff", "discount"]
+    },
+    {
+      "id": "medic",
+      "name": "Medic",
+      "slug": "medic",
+      "category": "Support",
+      "rarity": "Rare",
+      "description": "Removes stuns and debuffs from nearby towers. Pairs well with Accelerator and Engineer.",
+      "tags": ["support", "debuff-cleanser", "stun-removal"]
+    },
+    {
+      "id": "engineer",
+      "name": "Engineer",
+      "slug": "engineer",
+      "category": "Offense",
+      "rarity": "Rare",
+      "description": "High raw DPS at max level with good crowd control and sentry shields.",
+      "tags": ["dps", "crowd-control", "sentry"]
+    },
+    {
+      "id": "pursuit",
+      "name": "Pursuit",
+      "slug": "pursuit",
+      "category": "Offense",
+      "rarity": "Rare",
+      "description": "High DPS, full stun immunity, flying and lead detection. Follows enemies around the map.",
+      "tags": ["dps", "flying-detection", "lead-detection", "mobile"]
+    },
+    {
+      "id": "golden-minigunner",
+      "name": "Golden Minigunner",
+      "slug": "golden-minigunner",
+      "category": "Offense",
+      "rarity": "Golden",
+      "description": "No placement limit, cheap upgrades, excellent for solos and duos.",
+      "tags": ["dps", "no-limit", "cheap", "solo"]
+    },
+    {
+      "id": "shotgunner",
+      "name": "Shotgunner",
+      "slug": "shotgunner",
+      "category": "Offense",
+      "rarity": "Common",
+      "description": "Amazing cost efficiency, hits multiple enemies, no placement limit. Strong early-game tower.",
+      "tags": ["early-game", "cost-efficient", "no-limit", "crowd-control"]
+    },
+    {
+      "id": "ace-pilot",
+      "name": "Ace Pilot",
+      "slug": "ace-pilot",
+      "category": "Offense",
+      "rarity": "Common",
+      "description": "Essential for Hardcore mode early waves with flying detection and lead detection.",
+      "tags": ["hardcore", "flying-detection", "lead-detection", "early-game"]
+    },
+    {
+      "id": "jester",
+      "name": "Jester",
+      "slug": "jester",
+      "category": "Offense",
+      "rarity": "Rare",
+      "description": "Can confuse major bosses. Excellent crowd control with fire, ice, and poison bombs.",
+      "tags": ["boss-confuse", "crowd-control", "status-effects"]
+    }
+  ]
+}

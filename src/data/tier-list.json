@@ -1,0 +1,110 @@
+[
+  {
+    "id": "commander",
+    "name": "Commander",
+    "tier": "S",
+    "description": "Essential support. Call to Arms provides a massive firerate buff and can be chained across multiple Commanders.",
+    "bestBuilds": ["Accelerator + Commander", "Ranger + Commander"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "farm",
+    "name": "Farm",
+    "tier": "S",
+    "description": "Economy backbone. Multiple Farms generate massive cash for late-game defense.",
+    "bestBuilds": ["8-Farm economy", "Farm rush into late DPS"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "accelerator",
+    "name": "Accelerator",
+    "tier": "S",
+    "description": "Highest raw DPS in the game. Melts bosses when buffed by Commander and DJ Booth.",
+    "bestBuilds": ["Commander + DJ Booth + Accelerator", "Medic + Accelerator"],
+    "counters": ["Stuns without Medic support"],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "ranger",
+    "name": "Ranger",
+    "tier": "S",
+    "description": "Longest range, full stun immunity, flying detection. The most practical Hardcore DPS tower.",
+    "bestBuilds": ["Ranger spam", "Ranger + Commander"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "jester",
+    "name": "Jester",
+    "tier": "S",
+    "description": "Can confuse major bosses — a game-breaking mechanic. Strong crowd control with elemental bombs.",
+    "bestBuilds": ["Jester + high-DPS core"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "dj-booth",
+    "name": "DJ Booth",
+    "tier": "A",
+    "description": "Provides range and discount buffs. Multiplies the effectiveness of nearby DPS towers.",
+    "bestBuilds": ["DJ Booth + Accelerator cluster", "DJ Booth + Ranger cluster"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "medic",
+    "name": "Medic",
+    "tier": "A",
+    "description": "Removes stuns and debuffs. Enables Accelerator and Engineer to perform at full power.",
+    "bestBuilds": ["Medic + Accelerator", "Medic + Engineer"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "engineer",
+    "name": "Engineer",
+    "tier": "A",
+    "description": "High raw DPS at max level with sentries and shields. Great crowd control.",
+    "bestBuilds": ["Engineer + Medic", "Engineer + Commander"],
+    "counters": ["Fast moving bosses"],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "pursuit",
+    "name": "Pursuit",
+    "tier": "A",
+    "description": "High DPS with flying and lead detection. Follows enemies across the map.",
+    "bestBuilds": ["Pursuit + Commander", "Pursuit spam"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "golden-minigunner",
+    "name": "Golden Minigunner",
+    "tier": "A",
+    "description": "No placement limit and cheap upgrades. Excellent for solos and duos.",
+    "bestBuilds": ["Golden Minigunner spam", "Golden Minigunner + DJ Booth"],
+    "counters": [],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "shotgunner",
+    "name": "Shotgunner",
+    "tier": "A",
+    "description": "Amazing cost efficiency and crowd control. No placement limit.",
+    "bestBuilds": ["Shotgunner early-game spam", "Shotgunner + Commander"],
+    "counters": ["Flying enemies"],
+    "updatedDate": "2026-06-17"
+  },
+  {
+    "id": "ace-pilot",
+    "name": "Ace Pilot",
+    "tier": "B",
+    "description": "Essential for Hardcore early waves. Flying and lead detection at a low cost.",
+    "bestBuilds": ["Ace Pilot early waves", "Ace Pilot + Commander"],
+    "counters": ["High-health late-game enemies"],
+    "updatedDate": "2026-06-17"
+  }
+]
